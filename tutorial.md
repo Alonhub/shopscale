@@ -134,3 +134,5 @@ By decoupling the application state (the socket connection) from the application
 Before: Notification Service was a Single Point of Failure (SPOF).
 
 After: We can run 100+ instances of Notification Service. Redis ensures every user receives their message instantly.
+
+Source Code: https://github.com/Alonhub/shopscale/commit/26d4c17d262791a84c10cf78f532566105e8546e
